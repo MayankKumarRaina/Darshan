@@ -1,7 +1,7 @@
 # Privacy Policy — Darshan: Sacred Home Launcher
 
 **Effective Date:** December 26, 2026  
-**Developer:** [Your Developer Name]  
+**Developer:** Darshan Labs  
 **Package Name:** `com.darshan.launcher`
 
 Darshan: Sacred Home Launcher ("Darshan") is designed to operate privately on your device. We do not collect, store, sell, or share any personal data.
@@ -20,7 +20,7 @@ Darshan only requests Android permissions strictly required for launcher functio
 Because all data is stored exclusively on your device, clearing app data in Android Settings or uninstalling Darshan permanently removes all stored preferences and Sadhana history.
 
 ## 4. Contact
-For privacy questions or support, contact: **[your-support-email@example.com]**
+For privacy questions or support, contact: **[mayankkumarraina@gmail.com]**
 
 ---
 [View Terms of Service](./terms)

@@ -1,7 +1,7 @@
 # Terms of Service — Darshan: Sacred Home Launcher
 
 **Effective Date:** December 26, 2026  
-**Developer:** [Your Developer Name]  
+**Developer:** Darshan Labs  
 **Package Name:** `com.darshan.launcher`
 
 By purchasing, downloading, or using **Darshan: Sacred Home Launcher** ("Darshan"), you agree to these Terms of Service.
@@ -22,7 +22,7 @@ You agree not to reverse engineer, decompile, redistribute, or resell the applic
 Darshan is provided "as is" without warranties of any kind. Panchang dates, tithis, sunrise/sunset timings, and weather forecasts are provided for informational and personal reference purposes only. To the fullest extent permitted by applicable law, the developer is not liable for any indirect or incidental damages arising from use of the app.
 
 ## 6. Contact
-For support or inquiries, contact: **[your-support-email@example.com]**
+For support or inquiries, contact: **[mayankkumarraina@gmail.com]**
 
 ---
 [View Privacy Policy](./)
